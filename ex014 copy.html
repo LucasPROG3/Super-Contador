@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Contado</title>
+    <link rel="stylesheet" href="estilo14 copy.css">
+</head>
+<body>
+    <header>
+         <h1>Vamos contar</h1>
+    </header>
+    <section>
+        <div>
+            <!--Aqui vai ficar a caixa de inicio do meu contador-->
+            <p>Início:
+                <input type="number" name="inicio" id="txti">
+            </p>
+             <!--Aqui é a parte do incremento até quantos ele vai contar-->
+            <p>Fim:
+                <input type="number" name="fim" id="txtf">
+            </p>
+             <!--Aqui até quantos números ele vai pular-->
+            <p>Passo:
+                <input type="number" name="passo" id="txtp">
+            </p>
+            <input type="button" value="contador" onclick="contador()" > 
+        </div>
+        <div id="res">
+            Esperando a contagem...
+        </div>
+    </section>
+    <footer>
+        <p>&copy; CursoemVideo</p>
+    </footer>
+
+    <script src="script14 copy.js"></script>
+</body>
+</html>
